@@ -2,12 +2,13 @@
 <html lang="en-US">
 
 <head>
-    <title>Start Waves - Banking for All</title>
+    <title>Start Waves - StartPay V2 | Banking for All</title>
     <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="HandheldFriendly" content="true">
-    <meta name="author" content="bslthemes" />
+    <meta name="author" content="Start Waves FinTech" />
+    <meta name="description" content="StartPay V2 is very close to liftoff. Discover the next generation of Start Waves powered by our strategic partnership with Cybrid." />
 
     <!-- switzer font css -->
     <link rel="stylesheet" href="fonts/css/switzer.css" type="text/css" media="all">
@@ -22,9 +23,219 @@
     <!-- plax css -->
     <link rel="stylesheet" href="css/style.css" type="text/css" media="all">
 
+    <link rel="alternate" hreflang="es" href="https://www.startwaves.space/index.html" />
+    <link rel="alternate" hreflang="en" href="https://www.startwaves.space/index-en.html" />
+
     <!-- Favicon -->
     <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
     <link rel="icon" href="favicon.ico" type="image/x-icon">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- Custom styles for StartPay V2 Rocket Hero & Cybrid Alliance -->
+    <style>
+        .sw-launch-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: rgba(3, 166, 166, 0.12);
+            border: 1px solid rgba(3, 166, 166, 0.4);
+            color: #03A6A6;
+            padding: 8px 18px;
+            border-radius: 50px;
+            font-size: 13px;
+            font-weight: 700;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            margin-bottom: 24px;
+            box-shadow: 0 4px 20px rgba(3, 166, 166, 0.15);
+        }
+
+        .sw-pulse-dot {
+            width: 9px;
+            height: 9px;
+            background-color: #03A6A6;
+            border-radius: 50%;
+            display: inline-block;
+            animation: swPulse 1.6s infinite ease-in-out;
+        }
+
+        @keyframes swPulse {
+            0%, 100% { transform: scale(1); opacity: 1; box-shadow: 0 0 0 0 rgba(3, 166, 166, 0.7); }
+            50% { transform: scale(1.25); opacity: 0.85; box-shadow: 0 0 0 8px rgba(3, 166, 166, 0); }
+        }
+
+        .sw-rocket-stage {
+            position: relative;
+            width: 100%;
+            min-height: 460px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: radial-gradient(circle at 50% 50%, rgba(3, 166, 166, 0.16) 0%, rgba(13, 27, 42, 0.04) 55%, transparent 75%);
+            border-radius: 32px;
+            overflow: hidden;
+            padding: 20px;
+        }
+
+        .sw-rocket-wrapper {
+            position: relative;
+            z-index: 3;
+            animation: swRocketHover 3.4s ease-in-out infinite;
+            filter: drop-shadow(0 22px 32px rgba(3, 166, 166, 0.25));
+        }
+
+        @keyframes swRocketHover {
+            0%, 100% { transform: translateY(8px) rotate(-1.5deg); }
+            50% { transform: translateY(-18px) rotate(1.5deg); }
+        }
+
+        .sw-flame-main {
+            transform-origin: 150px 265px;
+            animation: swFlameFlicker 0.18s infinite alternate ease-in-out;
+        }
+
+        .sw-flame-inner {
+            transform-origin: 150px 265px;
+            animation: swFlameFlicker 0.12s infinite alternate-reverse ease-in-out;
+        }
+
+        @keyframes swFlameFlicker {
+            0% { transform: scaleY(0.92) scaleX(0.96); opacity: 0.9; }
+            100% { transform: scaleY(1.14) scaleX(1.04); opacity: 1; }
+        }
+
+        .sw-orbit-ring {
+            position: absolute;
+            width: 360px;
+            height: 360px;
+            border: 1px dashed rgba(3, 166, 166, 0.35);
+            border-radius: 50%;
+            animation: swSpinSlow 24s linear infinite;
+            z-index: 1;
+        }
+
+        .sw-orbit-ring-2 {
+            position: absolute;
+            width: 260px;
+            height: 260px;
+            border: 1px solid rgba(3, 166, 166, 0.18);
+            border-radius: 50%;
+            animation: swSpinReverse 16s linear infinite;
+            z-index: 1;
+        }
+
+        @keyframes swSpinSlow {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+
+        @keyframes swSpinReverse {
+            from { transform: rotate(360deg); }
+            to { transform: rotate(0deg); }
+        }
+
+        .sw-star {
+            position: absolute;
+            background: #03A6A6;
+            border-radius: 50%;
+            opacity: 0.6;
+            animation: swStarStreak 2.2s linear infinite;
+        }
+
+        .sw-star.s1 { width: 3px; height: 18px; left: 18%; animation-delay: 0s; }
+        .sw-star.s2 { width: 2px; height: 14px; left: 32%; animation-delay: 0.7s; }
+        .sw-star.s3 { width: 3px; height: 22px; right: 22%; animation-delay: 0.3s; }
+        .sw-star.s4 { width: 2px; height: 16px; right: 35%; animation-delay: 1.1s; }
+        .sw-star.s5 { width: 3px; height: 20px; left: 50%; animation-delay: 1.5s; }
+
+        @keyframes swStarStreak {
+            0% { top: -25px; opacity: 0; }
+            25% { opacity: 0.75; }
+            85% { opacity: 0.75; }
+            100% { top: 105%; opacity: 0; }
+        }
+
+        .sw-v2-floating-card {
+            position: absolute;
+            bottom: 24px;
+            right: 24px;
+            background: rgba(15, 23, 42, 0.92);
+            backdrop-filter: blur(10px);
+            color: #ffffff;
+            padding: 14px 20px;
+            border-radius: 16px;
+            border: 1px solid rgba(3, 166, 166, 0.45);
+            z-index: 4;
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+        }
+
+        .sw-cybrid-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(3, 166, 166, 0.1);
+            color: #03A6A6;
+            padding: 6px 14px;
+            border-radius: 30px;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            margin-bottom: 16px;
+        }
+
+        .sw-alliance-card {
+            background: linear-gradient(145deg, #0b1622 0%, #11263a 100%);
+            border-radius: 28px;
+            padding: 44px 36px;
+            color: #ffffff;
+            position: relative;
+            overflow: hidden;
+            border: 1px solid rgba(3, 166, 166, 0.3);
+            box-shadow: 0 24px 50px rgba(11, 22, 34, 0.18);
+        }
+
+        .sw-alliance-card::before {
+            content: "";
+            position: absolute;
+            top: -80px;
+            right: -80px;
+            width: 220px;
+            height: 220px;
+            background: radial-gradient(circle, rgba(3, 166, 166, 0.35), transparent 70%);
+            border-radius: 50%;
+        }
+
+        .sw-partner-badges {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            margin-bottom: 30px;
+            padding-bottom: 24px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+        }
+
+        .sw-partner-tag {
+            background: rgba(255, 255, 255, 0.08);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            padding: 10px 16px;
+            border-radius: 12px;
+            font-weight: 700;
+            font-size: 15px;
+            letter-spacing: 0.03em;
+            color: #ffffff;
+        }
+
+        .sw-alliance-metric {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 16px;
+            padding: 18px 20px;
+            margin-bottom: 16px;
+            border-left: 3px solid #03A6A6;
+        }
+    </style>
 
 </head>
 
@@ -35,7 +246,7 @@
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
 
-  // Configura ambas etiquetas
+  // Configure tags
   gtag('config', 'G-848KYJZLP8');       // Google Analytics
   gtag('config', 'AW-17058436671');     // Google Ads
 </script>
@@ -61,19 +272,19 @@
         <!-- back to top -->
         <div class="progress-wrap active-progress"></div>
 
-        <!-- top panel end -->
+        <!-- top panel -->
         <div class="mil-top-panel">
             <div class="container">
-                <a href="https://www.startwaves.co/" class="mil-logo">
-                    <img src="img/sw_logo_letras_svg_3.svg" alt="StartPay" width="166" height="64">
+                <a href="https://www.startwaves.space/index-en.html" class="mil-logo">
+                    <img src="img/sw_logo_letras_svg_3.svg" alt="Start Waves" width="166" height="64">
                 </a>
                 <nav class="mil-top-menu">
                     <ul>
                         <li>
-                            <a href="https://www.startwaves.co/">Home</a>
+                            <a href="https://www.startwaves.space/index-en.html">Home</a>
                         </li>
                         <li>
-                            <a href="https://market.startwaves.co/" target="blank">MarketCap</a>
+                            <a href="https://market.startwaves.space/" target="_blank" rel="noopener noreferrer">MarketCap</a>
                         </li>
                         <li class="mil-has-children">
                             <a href="#.">Start Waves</a>
@@ -86,18 +297,18 @@
                         </li>
                         <li>
                             <a href="contact.html">Contact</a>
-						</li>
-						<li class="mil-has-children">
+                        </li>
+                        <li class="mil-has-children">
                             <a href="#.">ES/EN</a>
                             <ul>
-                                <li><a href="https://www.startwaves.co/">ES</a></li>
+                                <li><a href="https://www.startwaves.space/index.html">ES</a></li>
                                 <li><a href="index-en.html">EN</a></li>
                             </ul>
                         </li>
                     </ul>
                 </nav>
                 <div class="mil-menu-buttons">
-                    <a href="https://wallet.startwaves.co/" class="mil-btn mil-sm" target="blank" rel="noopener noreferrer">Create Wallet</a>
+                    <a href="https://wallet.startwaves.space/" class="mil-btn mil-sm" target="_blank" rel="noopener noreferrer">Create Wallet</a>
                     <div class="mil-menu-btn">
                         <span></span>
                     </div>
@@ -109,23 +320,103 @@
         <!-- content -->
         <div id="smooth-content">
 
-            <!-- banner -->
+            <!-- banner / StartPay V2 Launch Hero -->
             <div class="mil-banner mil-dissolve">
                 <div class="container">
                     <div class="row align-items-center">
                         <div class="col-xl-6">
                             <div class="mil-banner-text">
-                                <h3 class="mil-text-gradient-2 mil-mb-20">Send crypto remittances anywhere in the world with near-zero fees</h3>
-                                <h2 class="mil-display mil-text-gradient-3 mil-mb-60">only with <b>StartPay</b>, easy and secure.</h2>
+                                <div class="sw-launch-badge">
+                                    <span class="sw-pulse-dot"></span>
+                                    <span>Imminent Liftoff • StartPay V2</span>
+                                </div>
+                                <h1 class="mil-display mil-text-gradient-3 mil-mb-30">StartPay V2 is very close to official launch.</h1>
+                                <h3 class="mil-text-gradient-2 mil-mb-40" style="font-weight: 400; line-height: 1.55;">We are preparing the liftoff of our next financial generation: a faster, smarter, and globally connected experience bridging crypto freedom with enterprise-grade banking infrastructure.</h3>
                                 <div class="mil-buttons-frame">
-                                    <a href="https://github.com/ElkinNocuaDev/startwavesweb/releases/download/StartPay/app-release-signed.apk" class="mil-btn mil-md mil-add-arrow" target="_blank" rel="noopener noreferrer" onclick="gtag('event', 'conversion', {'send_to': 'AW-17058436671'});">Download</a>
-                                    <a href="https://www.youtube.com/watch?v=2m3KCC2VsjU" class="mil-btn mil-md mil-light mil-add-play has-popup-video">Watch Tutorial</a>
+                                    <a href="#cybrid-alliance" class="mil-btn mil-md mil-add-arrow">Explore V2 Highlights</a>
+                                    <a href="https://github.com/ElkinNocuaDev/startwavesweb/releases/download/StartPay/app-release-signed.apk" class="mil-btn mil-md mil-light" target="_blank" rel="noopener noreferrer" onclick="gtag('event', 'conversion', {'send_to': 'AW-17058436671'});">Try Current App</a>
                                 </div>
                             </div>
                         </div>
                         <div class="col-xl-6">
-                            <div class="mil-banner-img">
-                                <img src="img/home-1/slide1-var.png" alt="StartPay" style="transform: translateX(10%)">
+                            <div class="sw-rocket-stage">
+                                <!-- Stars & speed streaks -->
+                                <span class="sw-star s1"></span>
+                                <span class="sw-star s2"></span>
+                                <span class="sw-star s3"></span>
+                                <span class="sw-star s4"></span>
+                                <span class="sw-star s5"></span>
+
+                                <!-- Orbital rings -->
+                                <div class="sw-orbit-ring"></div>
+                                <div class="sw-orbit-ring-2"></div>
+
+                                <!-- Animated SVG Rocket -->
+                                <div class="sw-rocket-wrapper">
+                                    <svg width="300" height="360" viewBox="0 0 300 360" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="StartPay V2 Rocket Launching">
+                                        <defs>
+                                            <linearGradient id="rocketBody" x1="150" y1="30" x2="150" y2="255" gradientUnits="userSpaceOnUse">
+                                                <stop offset="0%" stop-color="#FFFFFF"/>
+                                                <stop offset="65%" stop-color="#E6F4F4"/>
+                                                <stop offset="100%" stop-color="#B8D8D8"/>
+                                            </linearGradient>
+                                            <linearGradient id="rocketNose" x1="115" y1="30" x2="185" y2="105" gradientUnits="userSpaceOnUse">
+                                                <stop offset="0%" stop-color="#05D5D5"/>
+                                                <stop offset="100%" stop-color="#027373"/>
+                                            </linearGradient>
+                                            <linearGradient id="rocketFin" x1="0" y1="0" x2="1" y2="1">
+                                                <stop offset="0%" stop-color="#03A6A6"/>
+                                                <stop offset="100%" stop-color="#0D1B2A"/>
+                                            </linearGradient>
+                                            <linearGradient id="flameOuter" x1="150" y1="260" x2="150" y2="345" gradientUnits="userSpaceOnUse">
+                                                <stop offset="0%" stop-color="#05E6E6"/>
+                                                <stop offset="50%" stop-color="#03A6A6"/>
+                                                <stop offset="100%" stop-color="rgba(3,166,166,0)"/>
+                                            </linearGradient>
+                                            <linearGradient id="flameCore" x1="150" y1="260" x2="150" y2="320" gradientUnits="userSpaceOnUse">
+                                                <stop offset="0%" stop-color="#FFFFFF"/>
+                                                <stop offset="70%" stop-color="#A7FFFF"/>
+                                                <stop offset="100%" stop-color="rgba(167,255,255,0)"/>
+                                            </linearGradient>
+                                        </defs>
+
+                                        <!-- Outer thruster flame -->
+                                        <path class="sw-flame-main" d="M126 262 C118 292, 134 326, 150 348 C166 326, 182 292, 174 262 Z" fill="url(#flameOuter)"/>
+                                        <!-- Inner flame core -->
+                                        <path class="sw-flame-inner" d="M136 262 C132 284, 141 306, 150 322 C159 306, 168 284, 164 262 Z" fill="url(#flameCore)"/>
+
+                                        <!-- Left fin -->
+                                        <path d="M108 190 L66 238 C62 243, 65 250, 72 250 L108 242 Z" fill="url(#rocketFin)"/>
+                                        <!-- Right fin -->
+                                        <path d="M192 190 L234 238 C238 243, 235 250, 228 250 L192 242 Z" fill="url(#rocketFin)"/>
+
+                                        <!-- Nozzle -->
+                                        <path d="M124 246 L176 246 L168 264 L132 264 Z" fill="#0D1B2A"/>
+
+                                        <!-- Main fuselage -->
+                                        <path d="M150 28 C112 72, 102 140, 108 246 L192 246 C198 140, 188 72, 150 28 Z" fill="url(#rocketBody)" stroke="#03A6A6" stroke-width="2"/>
+
+                                        <!-- Nose cone -->
+                                        <path d="M150 28 C128 54, 118 78, 114 98 L186 98 C182 78, 172 54, 150 28 Z" fill="url(#rocketNose)"/>
+
+                                        <!-- Center stabilizer fin -->
+                                        <rect x="146" y="205" width="8" height="48" rx="4" fill="#03A6A6"/>
+
+                                        <!-- Porthole window -->
+                                        <circle cx="150" cy="148" r="28" fill="#0D1B2A" stroke="#03A6A6" stroke-width="5"/>
+                                        <circle cx="150" cy="148" r="20" fill="#132A42"/>
+                                        <path d="M138 139 A14 14 0 0 1 158 136" stroke="#7DF9FF" stroke-width="3" stroke-linecap="round"/>
+
+                                        <!-- V2 badge on hull -->
+                                        <text x="150" y="196" text-anchor="middle" fill="#0D1B2A" font-family="sans-serif" font-weight="800" font-size="14" letter-spacing="1.5">V2</text>
+                                    </svg>
+                                </div>
+
+                                <!-- Floating status card -->
+                                <div class="sw-v2-floating-card">
+                                    <div style="font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; color: #05D5D5; font-weight: 700;">Next Generation</div>
+                                    <div style="font-size: 15px; font-weight: 600; margin-top: 2px;">StartPay V2 • Final Countdown</div>
+                                </div>
                             </div>
                         </div>
                     </div>
@@ -133,48 +424,69 @@
             </div>
             <!-- banner end -->
 
-            <!-- features -->
-            <div class="mil-features mil-p-160-80">
+            <!-- second section: Strategic Partnership with Cybrid -->
+            <div id="cybrid-alliance" class="mil-features mil-p-160-80">
                 <div class="container">
                     <div class="row flex-sm-row-reverse justify-content-between align-items-center">
                         <div class="col-xl-6 mil-mb-80">
-                            <h2 class="mil-mb-30 mil-up">Exclusive benefits for using<br>StartPay</h2>
+                            <div class="sw-cybrid-pill">
+                                <i class="fas fa-handshake"></i>
+                                <span>Official Strategic Alliance</span>
+                            </div>
+                            <h2 class="mil-mb-30 mil-up">Start Waves + Cybrid:<br>The ultimate bridge between traditional finance and crypto</h2>
+                            <p class="mil-text-m mil-soft mil-mb-40 mil-up">Through our partnership with <strong>Cybrid</strong>, StartPay V2 integrates enterprise-grade regulated financial infrastructure so you can move funds seamlessly between the banking system and blockchain networks.</p>
                             <ul class="mil-list-1">
                                 <li>
                                     <div class="mil-up">
-                                        <h5 class="mil-mb-15 mil-up">Instant Transactions</h5>
-                                        <p class="mil-text-m mil-soft mil-up">Send money instantly <br>without complications or delays.</p>
+                                        <h5 class="mil-mb-15 mil-up">Seamless Fiat ↔ Crypto On/Off-Ramps</h5>
+                                        <p class="mil-text-m mil-soft mil-up">Convert USD and supported fiat currencies into cryptocurrencies or stablecoins (USDC/USDT) and withdraw directly to bank accounts with speed and transparency.</p>
                                     </div>
                                 </li>
                                 <li>
                                     <div class="mil-up">
-                                        <h5 class="mil-mb-15 mil-up">Guaranteed Security</h5>
-                                        <p class="mil-text-m mil-soft mil-up">Protect your financial information with our advanced <br>security protocols.</p>
+                                        <h5 class="mil-mb-15 mil-up">Integrated Banking Rails &amp; Global Payouts</h5>
+                                        <p class="mil-text-m mil-soft mil-up">Leverage connected bank settlement rails, streamlined cross-border transfers, and institutional liquidity backed by Cybrid's API infrastructure.</p>
                                     </div>
                                 </li>
                                 <li>
                                     <div class="mil-up">
-                                        <h5 class="mil-mb-15 mil-up">Global Coverage</h5>
-                                        <p class="mil-text-m mil-soft mil-up">Access our global network, available in more than <br>169 countries for international transactions.</p>
+                                        <h5 class="mil-mb-15 mil-up">Built-In Compliance &amp; Bank-Grade Security</h5>
+                                        <p class="mil-text-m mil-soft mil-up">Transactions protected under international regulatory standards (KYC/AML) and continuous monitoring while preserving a clean, user-first experience.</p>
                                     </div>
                                 </li>
                             </ul>
                         </div>
                         <div class="col-xl-5 mil-mb-80">
-                            <div class="mil-image-frame mil-visible-overflow">
-                                <img src="img/2.png" alt="image" class="mil-up">
-                                <div class="mil-img-box mil-accent-box mil-up">
-                                    <div>
-                                        <h2 class="mil-light mil-mb-15">100%</h2>
-                                        <p class="mil-text-s mil-light">Secure <br>Remittances</p>
-                                    </div>
+                            <div class="sw-alliance-card mil-up">
+                                <div class="sw-partner-badges">
+                                    <span class="sw-partner-tag">START WAVES</span>
+                                    <span style="color: #03A6A6; font-size: 20px;"><i class="fas fa-link"></i></span>
+                                    <span class="sw-partner-tag" style="border-color: #03A6A6; color: #05D5D5;">CYBRID</span>
+                                </div>
+
+                                <h4 class="mil-light mil-mb-20">Powering StartPay V2</h4>
+                                <p class="mil-text-s" style="color: rgba(255,255,255,0.75); margin-bottom: 28px;">A hybrid financial architecture engineered to deliver true interoperability between digital assets and regulated banking services.</p>
+
+                                <div class="sw-alliance-metric">
+                                    <div style="font-size: 13px; color: #05D5D5; font-weight: 700;">LIQUIDITY &amp; CONVERSION</div>
+                                    <div style="font-size: 16px; font-weight: 600; margin-top: 4px;">Fast Fiat-to-Stablecoin Exchange</div>
+                                </div>
+
+                                <div class="sw-alliance-metric">
+                                    <div style="font-size: 13px; color: #05D5D5; font-weight: 700;">ENTERPRISE INFRASTRUCTURE</div>
+                                    <div style="font-size: 16px; font-weight: 600; margin-top: 4px;">Connected Banking Rails via Cybrid API</div>
+                                </div>
+
+                                <div class="sw-alliance-metric" style="margin-bottom: 0;">
+                                    <div style="font-size: 13px; color: #05D5D5; font-weight: 700;">GLOBAL REACH</div>
+                                    <div style="font-size: 16px; font-weight: 600; margin-top: 4px;">Borderless Cross-Border Payments &amp; Remittances</div>
                                 </div>
                             </div>
                         </div>
                     </div>
                 </div>
             </div>
-            <!-- features end -->
+            <!-- second section end -->
 
             <!-- facts -->
             <div class="mil-facts mil-p-0-80">
@@ -184,54 +496,54 @@
                             <div class="row">
                                 <div class="col-xl-6 mil-sm-text-center mil-mb-30 mil-up">
                                     <p class="h1 mil-display mil-mb-15"><span class="mil-accent mil-counter" data-number="1">1</span><span class="mil-pale">k</span><span class="mil-pale">+</span></p>
-                                    <h5>Users</h5>
+                                    <h5>Active Users Across Our Ecosystem</h5>
                                 </div>
                                 <div class="col-xl-6 mil-sm-text-center mil-mb-80 mil-up">
                                     <p class="h1 mil-display mil-mb-15"><span class="mil-accent mil-counter" data-number="170">170</span><span class="mil-pale">+</span></p>
-                                    <h5>Countries in Our Network</h5>
+                                    <h5>Countries with Borderless Crypto Access</h5>
                                 </div>
                             </div>
                         </div>
                         <div class="col-xl-5 mil-mb-80">
-                            <p class="mil-text-m mil-soft mil-up">Discover the data driving <b>StartPay's</b> success. From our growing user base to our global network reach, these numbers reflect our impact on the financial world and the strategy behind our growth.</p>
+                            <p class="mil-text-m mil-soft mil-up">With the upcoming launch of <b>StartPay V2</b> and our integration with <b>Cybrid</b>, we are expanding our capabilities to connect bank accounts, stablecoins, and cryptocurrencies in one unified platform.</p>
                         </div>
                     </div>
                 </div>
             </div>
             <!-- facts end -->
 
-            <!-- call to action -->
+            <!-- call to action: V2 Pillars -->
             <div class="mil-cta mil-up">
                 <div class="container">
                     <div class="mil-out-frame mil-p-160-100">
                         <div class="row align-items-end">
                             <div class="col-xl-8 mil-mb-80-adaptive-30">
-                                <h2 class="mil-up">Innovation and efficiency in every transaction</h2>
+                                <h2 class="mil-up">What's coming in StartPay Version 2?</h2>
                             </div>
                             <div class="col-xl-4 mil-mb-80 mil-up">
-                                <a href="register.html" class="mil-btn mil-m mil-add-arrow mil-adaptive-right">Learn More</a>
+                                <a href="contact.html" class="mil-btn mil-m mil-add-arrow mil-adaptive-right">Request Early Access</a>
                             </div>
                         </div>
                         <div class="row">
                             <div class="col-xl-4 mil-mb-60">
                                 <div class="mil-icon-box">
                                     <img src="img/home-1/icons/1.svg" alt="icon" class="mil-mb-30 mil-up">
-                                    <h5 class="mil-mb-30 mil-up">Unmatched Speed</h5>
-                                    <p class="mil-text-m mil-soft mil-up">Make instant transfers and enjoy the unparalleled speed <br>of <b>StartPay</b> in every transaction.</p>
+                                    <h5 class="mil-mb-30 mil-up">Hybrid Financial Engine</h5>
+                                    <p class="mil-text-m mil-soft mil-up">Combines blockchain speed with banking rails powered by Cybrid for fast deposits, withdrawals, and global settlements.</p>
                                 </div>
                             </div>
                             <div class="col-xl-4 mil-mb-60">
                                 <div class="mil-icon-box">
                                     <img src="img/home-1/icons/2.svg" alt="icon" class="mil-mb-30 mil-up">
-                                    <h5 class="mil-mb-30 mil-up">Extensive Global Network</h5>
-                                    <p class="mil-text-m mil-soft mil-up">Connect with the world through our global network <br>present in over 170 countries.</p>
+                                    <h5 class="mil-mb-30 mil-up">Multi-Currency &amp; Stablecoins</h5>
+                                    <p class="mil-text-m mil-soft mil-up">Manage Bitcoin, Ethereum, USDT, USDC, and fiat currencies from a unified interface built for everyday users and global businesses.</p>
                                 </div>
                             </div>
                             <div class="col-xl-4 mil-mb-60">
                                 <div class="mil-icon-box">
                                     <img src="img/home-1/icons/3.svg" alt="icon" class="mil-mb-30 mil-up">
-                                    <h5 class="mil-mb-30 mil-up">Advanced Security</h5>
-                                    <p class="mil-text-m mil-soft mil-up">Protect your assets with our robust security protocols <br>and cutting-edge technology.</p>
+                                    <h5 class="mil-mb-30 mil-up">Security &amp; User Control</h5>
+                                    <p class="mil-text-m mil-soft mil-up">Advanced encryption architecture and institutional security standards so you can operate with confidence on every transaction.</p>
                                 </div>
                             </div>
                         </div>
@@ -245,26 +557,26 @@
                 <div class="container">
                     <div class="row justify-content-between align-items-center">
                         <div class="col-xl-6 mil-mb-80">
-                            <h2 class="mil-mb-30 mil-up">The perfect solution for sending your remittances</h2>
-                            <p class="mil-text-m mil-soft mil-mb-60 mil-up">Make your personal transfers <br>quickly and easily.</p>
+                            <h2 class="mil-mb-30 mil-up">A new era at www.startwaves.space</h2>
+                            <p class="mil-text-m mil-soft mil-mb-60 mil-up">We are evolving our digital and technological identity to power your financial operations worldwide.</p>
                             <ul class="mil-list-2">
                                 <li>
                                     <div class="mil-up">
-                                        <h5 class="mil-mb-15">Intuitive Interface</h5>
-                                        <p class="mil-text-m mil-soft">Navigate the app easily <br>to complete your transactions without complications.</p>
+                                        <h5 class="mil-mb-15">Redesigned StartPay V2 Experience</h5>
+                                        <p class="mil-text-m mil-soft">Streamlined workflows to buy, convert, send, and receive funds in seconds without steep learning curves.</p>
                                     </div>
                                 </li>
                                 <li>
                                     <div class="mil-up">
-                                        <h5 class="mil-mb-15">High-Level Security</h5>
-                                        <p class="mil-text-m mil-soft">Protect your transfers and personal data <br>with our advanced security measures.</p>
+                                        <h5 class="mil-mb-15">Backed by Global Partnerships</h5>
+                                        <p class="mil-text-m mil-soft">Our integration with Cybrid strengthens our operational backbone to scale modern financial services across Latin America and beyond.</p>
                                     </div>
                                 </li>
                             </ul>
                         </div>
                         <div class="col-xl-5 mil-mb-80">
                             <div class="mil-image-frame mil-visible-overflow">
-                                <img src="img/home-1/3-1.png" alt="image" class="mil-up">
+                                <img src="img/home-1/3-1.png" alt="StartPay V2 App" class="mil-up">
                                 <div class="mil-img-box mil-right-max mil-soft-box mil-up">
                                     <img src="img/home-1/icons/4.svg" alt="icon">
                                 </div>
@@ -288,7 +600,7 @@
                                                 <path d="M13.0425 9.59881C13.734 7.27646 15.0099 5.16456 16.7515 3.45982C17.0962 3.11455 17.2958 2.65336 17.31 2.16891C17.3243 1.68445 17.1523 1.2126 16.8285 0.848135L16.6225 0.619235C16.3552 0.313531 15.9908 0.106228 15.5887 0.0311485C15.1866 -0.0439312 14.7706 0.0176452 14.4085 0.205827C-0.299477 8.01918 -0.116489 18.6169 0.0295105 20.4165C0.0195105 20.6139 -0.000488281 20.8112 -0.000488281 21.0085C0.0518962 23.1543 0.724816 25.2405 1.93898 27.0214C3.15314 28.8023 4.85796 30.2037 6.85252 31.0604C8.84709 31.9171 11.0483 32.1935 13.1967 31.8569C15.3452 31.5203 17.3514 30.5848 18.9788 29.1606C20.6063 27.7364 21.7873 25.8829 22.3826 23.8185C22.9779 21.7541 22.9627 19.5648 22.3389 17.5086C21.715 15.4524 20.5085 13.615 18.8614 12.2129C17.2144 10.8108 15.1954 9.90246 13.0425 9.59487V9.59881Z" fill="#03A6A6" />
                                                 <path d="M40.2255 9.59881C40.9171 7.27648 42.193 5.16459 43.9345 3.45982C44.2793 3.11455 44.4788 2.65336 44.4931 2.16891C44.5074 1.68445 44.3353 1.2126 44.0115 0.848135L43.8055 0.619235C43.5382 0.313531 43.1738 0.106228 42.7717 0.0311485C42.3696 -0.0439312 41.9536 0.0176452 41.5915 0.205827C26.8835 8.01918 27.0665 18.6169 27.2115 20.4165C27.2015 20.6139 27.1815 20.8112 27.1815 21.0085C27.2332 23.1544 27.9055 25.241 29.1191 27.0224C30.3328 28.8038 32.0373 30.2057 34.0318 31.063C36.0262 31.9203 38.2274 32.1972 40.3761 31.8611C42.5248 31.525 44.5313 30.5899 46.1591 29.166C47.787 27.742 48.9684 25.8887 49.5641 23.8242C50.1599 21.7598 50.1451 19.5704 49.5215 17.514C48.8979 15.4576 47.6915 13.6199 46.0445 12.2176C44.3975 10.8152 42.3785 9.90659 40.2255 9.59881Z" fill="#03A6A6" />
                                             </svg>
-                                            <p class="mil-mb-60 mil-up">StartPay isn't just a digital wallet, it's a comprehensive solution. Its global network, high security standards, and variety of options make it my first choice for remittances.</p>
+                                            <p class="mil-mb-60 mil-up">StartPay isn't just a digital wallet, it's a comprehensive solution. Its global network, high security standards, and seamless experience make it my first choice for international transfers.</p>
                                             <img src="img/faces/2-1.jpg" alt="Customer" class="mil-mb-15 mil-up">
                                             <h5 class="mil-up">Ana R., Mexico</h5>
                                         </blockquote>
@@ -299,7 +611,7 @@
                                                 <path d="M13.0425 9.59881C13.734 7.27646 15.0099 5.16456 16.7515 3.45982C17.0962 3.11455 17.2958 2.65336 17.31 2.16891C17.3243 1.68445 17.1523 1.2126 16.8285 0.848135L16.6225 0.619235C16.3552 0.313531 15.9908 0.106228 15.5887 0.0311485C15.1866 -0.0439312 14.7706 0.0176452 14.4085 0.205827C-0.299477 8.01918 -0.116489 18.6169 0.0295105 20.4165C0.0195105 20.6139 -0.000488281 20.8112 -0.000488281 21.0085C0.0518962 23.1543 0.724816 25.2405 1.93898 27.0214C3.15314 28.8023 4.85796 30.2037 6.85252 31.0604C8.84709 31.9171 11.0483 32.1935 13.1967 31.8569C15.3452 31.5203 17.3514 30.5848 18.9788 29.1606C20.6063 27.7364 21.7873 25.8829 22.3826 23.8185C22.9779 21.7541 22.9627 19.5648 22.3389 17.5086C21.715 15.4524 20.5085 13.615 18.8614 12.2129C17.2144 10.8108 15.1954 9.90246 13.0425 9.59487V9.59881Z" fill="#03A6A6" />
                                                 <path d="M40.2255 9.59881C40.9171 7.27648 42.193 5.16459 43.9345 3.45982C44.2793 3.11455 44.4788 2.65336 44.4931 2.16891C44.5074 1.68445 44.3353 1.2126 44.0115 0.848135L43.8055 0.619235C43.5382 0.313531 43.1738 0.106228 42.7717 0.0311485C42.3696 -0.0439312 41.9536 0.0176452 41.5915 0.205827C26.8835 8.01918 27.0665 18.6169 27.2115 20.4165C27.2015 20.6139 27.1815 20.8112 27.1815 21.0085C27.2332 23.1544 27.9055 25.241 29.1191 27.0224C30.3328 28.8038 32.0373 30.2057 34.0318 31.063C36.0262 31.9203 38.2274 32.1972 40.3761 31.8611C42.5248 31.525 44.5313 30.5899 46.1591 29.166C47.787 27.742 48.9684 25.8887 49.5641 23.8242C50.1599 21.7598 50.1451 19.5704 49.5215 17.514C48.8979 15.4576 47.6915 13.6199 46.0445 12.2176C44.3975 10.8152 42.3785 9.90659 40.2255 9.59881Z" fill="#03A6A6" />
                                             </svg>
-                                            <p class="mil-mb-60 mil-up">StartPay has changed how I send money to my family. Crypto remittances arrive in minutes with almost no cost, something impossible with traditional methods. Fast, secure, and hassle-free!</p>
+                                            <p class="mil-mb-60 mil-up">StartPay has transformed how I manage digital assets and send funds to my family. Crypto transfers arrive in minutes with minimal cost, and I can't wait for StartPay V2 to go live!</p>
                                             <img src="img/faces/1-1.jpg" alt="Customer" class="mil-mb-15 mil-up">
                                             <h5 class="mil-up">Carlos M., Venezuela</h5>
                                         </blockquote>
@@ -310,7 +622,7 @@
                                                 <path d="M13.0425 9.59881C13.734 7.27646 15.0099 5.16456 16.7515 3.45982C17.0962 3.11455 17.2958 2.65336 17.31 2.16891C17.3243 1.68445 17.1523 1.2126 16.8285 0.848135L16.6225 0.619235C16.3552 0.313531 15.9908 0.106228 15.5887 0.0311485C15.1866 -0.0439312 14.7706 0.0176452 14.4085 0.205827C-0.299477 8.01918 -0.116489 18.6169 0.0295105 20.4165C0.0195105 20.6139 -0.000488281 20.8112 -0.000488281 21.0085C0.0518962 23.1543 0.724816 25.2405 1.93898 27.0214C3.15314 28.8023 4.85796 30.2037 6.85252 31.0604C8.84709 31.9171 11.0483 32.1935 13.1967 31.8569C15.3452 31.5203 17.3514 30.5848 18.9788 29.1606C20.6063 27.7364 21.7873 25.8829 22.3826 23.8185C22.9779 21.7541 22.9627 19.5648 22.3389 17.5086C21.715 15.4524 20.5085 13.615 18.8614 12.2129C17.2144 10.8108 15.1954 9.90246 13.0425 9.59487V9.59881Z" fill="#03A6A6" />
                                                 <path d="M40.2255 9.59881C40.9171 7.27648 42.193 5.16459 43.9345 3.45982C44.2793 3.11455 44.4788 2.65336 44.4931 2.16891C44.5074 1.68445 44.3353 1.2126 44.0115 0.848135L43.8055 0.619235C43.5382 0.313531 43.1738 0.106228 42.7717 0.0311485C42.3696 -0.0439312 41.9536 0.0176452 41.5915 0.205827C26.8835 8.01918 27.0665 18.6169 27.2115 20.4165C27.2015 20.6139 27.1815 20.8112 27.1815 21.0085C27.2332 23.1544 27.9055 25.241 29.1191 27.0224C30.3328 28.8038 32.0373 30.2057 34.0318 31.063C36.0262 31.9203 38.2274 32.1972 40.3761 31.8611C42.5248 31.525 44.5313 30.5899 46.1591 29.166C47.787 27.742 48.9684 25.8887 49.5641 23.8242C50.1599 21.7598 50.1451 19.5704 49.5215 17.514C48.8979 15.4576 47.6915 13.6199 46.0445 12.2176C44.3975 10.8152 42.3785 9.90659 40.2255 9.59881Z" fill="#03A6A6" />
                                             </svg>
-                                            <p class="mil-mb-60 mil-up">Sending money across the world has never been easier. With StartPay, I make cryptocurrency transfers without worrying about high fees or delays. It's the best option for those seeking efficiency and savings.</p>
+                                            <p class="mil-mb-60 mil-up">Moving funds across borders as a freelancer has never been easier. Start Waves gives me multi-currency flexibility without high fees or banking friction.</p>
                                             <img src="img/faces/3-1.jpg" alt="Customer" class="mil-mb-15 mil-up">
                                             <h5 class="mil-up">Rodrigo P., Colombia</h5>
                                         </blockquote>
@@ -331,8 +643,8 @@
             <!-- brands -->
             <div class="mil-brands mil-p-0-160">
                 <div class="container">
-                    <h5 class="mil-text-center mil-soft mil-mb-60 mil-up">Join over 1,000 users already enjoying a fast, secure, and truly decentralized wallet.</h5>
-                    <div class="row justify-content-center">
+                    <h5 class="mil-text-center mil-soft mil-mb-60 mil-up">Powering the next generation of digital finance alongside world-class technology partners</h5>
+                    <div class="row justify-content-center align-items-center">
                         <div class="col-6 col-md-2 mil-text-center">
                             <div class="mil-brand">
                                 <img src="img/brands/1mod.svg" alt="brand" class="mil-up">
@@ -361,9 +673,9 @@
                         <div class="mil-gradient-plus"></div>
                         <div class="row justify-content-between align-items-center">
                             <div class="col-xl-7 mil-mt-60">
-                                <h2 class="mil-mb-30 mil-up">Transfer More, Pay Less!</h2>
-                                <p class="mil-text-m mil-mb-60 mil-up">Enjoy transactions with minimal costs <br>and make the most of your money.</p>
-                                <div class="mil-up"><a href="https://github.com/ElkinNocuaDev/startwavesweb/releases/download/StartPay/app-release-signed.apk" class="mil-btn mil-md mil-add-arrow" target="_blank" rel="noopener noreferrer">Download StartPay</a></div>
+                                <h2 class="mil-mb-30 mil-up">Get ready for StartPay V2 liftoff</h2>
+                                <p class="mil-text-m mil-mb-60 mil-up">While we finalize our upcoming V2 release powered by Cybrid, you can already download StartPay or launch your web wallet at startwaves.space.</p>
+                                <div class="mil-up"><a href="https://wallet.startwaves.space/" class="mil-btn mil-md mil-add-arrow" target="_blank" rel="noopener noreferrer">Open StartPay Web</a></div>
                             </div>
                             <div class="col-xl-5 mil-mt-60">
                                 <img src="img/home-1/5-1.png" alt="img" style="width: 100%" class="mil-up">
@@ -380,88 +692,64 @@
                     <div class="row justify-content-center">
                         <div class="col-xl-8">
                             <div class="mil-text-center">
-                                <h2 class="mil-mb-30 mil-up">Explore our <br>FAQs</h2>
-                                <p class="mil-text-m mil-soft mil-mb-60 mil-up">Find quick and clear answers <br>to the most common questions about StartPay.</p>
+                                <h2 class="mil-mb-30 mil-up">Frequently Asked Questions <br>StartPay V2 &amp; Cybrid</h2>
+                                <p class="mil-text-m mil-soft mil-mb-60 mil-up">Find clear answers about our upcoming release <br>and new platform capabilities.</p>
                             </div>
 
                             <div class="mil-accordion">
 
                                 <div class="mil-accordion-group mil-up">
                                     <div class="mil-accordion-menu">
-                                        <h5>How can I send money with StartPay?</h5>
+                                        <h5>What's new in StartPay Version 2?</h5>
 
                                         <div class="mil-accordion-icon"><i class="fas fa-chevron-up"></i></div>
 
                                     </div>
                                     <div class="mil-accordion-content">
-                                        <p class="mil-text-m mil-soft">Sending money with StartPay is easy and secure. Just follow these steps:
-                                            <br><br>
-                                            1. Download <a href="https://github.com/ElkinNocuaDev/startwavesweb/releases/download/StartPay/app-release-signed.apk" target="_blank" rel="noopener noreferrer">StartPay</a> or visit <a href="https://wallet.startwaves.co/" target="_blank" rel="noopener noreferrer">StartPay Web</a>.
-                                            <br>
-                                            2. Open the app and select the cryptocurrency you want to start your wallet with.
-                                            <br>
-                                            3. Copy and save your security phrase in a safe place.
-                                            <br><br>
-                                            Once your wallet is set up, you can make transfers quickly and with minimal costs.
+                                        <p class="mil-text-m mil-soft">StartPay V2 is a complete evolution of our platform featuring a faster, cleaner user interface, expanded support for stablecoins and cryptocurrencies, and integrated regulated financial infrastructure powered by our strategic alliance with Cybrid to connect traditional banking with digital assets.
                                         </p>
                                     </div>
                                 </div>
 
                                 <div class="mil-accordion-group mil-up">
                                     <div class="mil-accordion-menu">
-                                        <h5>What security measures does StartPay have to protect my transactions?</h5>
+                                        <h5>What benefits does the Start Waves &amp; Cybrid partnership bring?</h5>
 
                                         <div class="mil-accordion-icon"><i class="fas fa-chevron-up"></i></div>
                                     </div>
                                     <div class="mil-accordion-content">
                                         <p class="mil-text-m mil-soft">
-                                            At StartPay, we ensure maximum security in every transaction with advanced technologies:
-                                            <br><br>
-                                            End-to-end encryption – All information and funds are protected with advanced encryption.
-                                            <br>
-                                            Encrypted funds – Your money is protected with blockchain security systems, ensuring secure and unalterable transactions.
-                                            <br>
-                                            Advanced security protocols – We comply with the highest standards in the financial sector.
-                                            <br>
-                                            Real-time monitoring – We detect and prevent suspicious activities to keep your funds safe.
-                                            <br><br>
-                                            With StartPay, every transaction is secure, fast, and reliable.
+                                            Our partnership with Cybrid unlocks enterprise-grade financial capabilities, including smooth fiat-to-crypto conversions (On/Off-Ramps), connected banking settlement rails, deep liquidity, and international regulatory compliance (KYC/AML) for secure global transactions.
                                         </p>
                                     </div>
                                 </div>
 
                                 <div class="mil-accordion-group mil-up">
                                     <div class="mil-accordion-menu">
-                                        <h5>What is the coverage of the StartPay network?</h5>
+                                        <h5>Can I keep using StartPay before V2 launches?</h5>
 
                                         <div class="mil-accordion-icon"><i class="fas fa-chevron-up"></i></div>
                                     </div>
                                     <div class="mil-accordion-content">
                                         <p class="mil-text-m mil-soft">
-                                            The StartPay network has global coverage, allowing you to send and receive crypto remittances in over 170 countries.
-                                            <br><br>
-                                            Thanks to our advanced infrastructure, you can make transactions quickly, securely, and with minimal costs, no matter where you are.
+                                            Yes. You can continue using our web wallet at <a href="https://wallet.startwaves.space/" target="_blank" rel="noopener noreferrer">wallet.startwaves.space</a> or download the current Android application. Your assets and recovery phrases remain fully compatible with our platform upgrades.
                                         </p>
                                     </div>
                                 </div>
 
                                 <div class="mil-accordion-group mil-up">
                                     <div class="mil-accordion-menu">
-                                        <h5>How can I contact StartPay customer support?</h5>
+                                        <h5>How can I contact the Start Waves support team?</h5>
 
                                         <div class="mil-accordion-icon"><i class="fas fa-chevron-up"></i></div>
                                     </div>
                                     <div class="mil-accordion-content">
                                         <p class="mil-text-m mil-soft">
-                                            If you need help, our support team is available to assist you:
+                                            If you need assistance or business inquiries regarding the StartPay V2 launch, reach us through our official channels on our new domain:
                                             <br><br>
-                                            Email: ayuda@startwaves.co
+                                            Email: ayuda@startwaves.space / soporte@startwaves.space
                                             <br><br>
-                                            Live chat: Available in the app and on our website.
-                                            <br><br>
-                                            In-app support: Access the help section from the StartPay main menu.
-                                            <br><br>
-                                            Social media: Find us on our official platforms for quick assistance.
+                                            24/7 Telegram Support: Available directly via the floating support button on this website.
                                         </p>
                                     </div>
                                 </div>
@@ -479,9 +767,9 @@
                     <div class="mil-out-frame mil-visible mil-image mil-illustration-fix mil-p-160-0">
                         <div class="row align-items-end">
                             <div class="mil-text-center">
-                                <h2 class="mil-mb-30 mil-light mil-up">Send Remittances with Confidence <br>Guaranteed protection and minimal costs in every transaction</h2>
-                                <p class="mil-text-m mil-dark-soft mil-mb-60 mil-up">Discover how we make every crypto remittance <br>a secure and reliable experience for you.</p>
-                                <div class="mil-up mil-mb-60"><a href="https://github.com/ElkinNocuaDev/startwavesweb/releases/download/StartPay/app-release-signed.apk" class="mil-btn mil-button-transform mil-md mil-add-arrow" target="_blank" rel="noopener noreferrer">Download StartPay</a></div>
+                                <h2 class="mil-mb-30 mil-light mil-up">The future of digital payments is ready for liftoff</h2>
+                                <p class="mil-text-m mil-dark-soft mil-mb-60 mil-up">Join the Start Waves community at www.startwaves.space and be among the first to experience StartPay V2.</p>
+                                <div class="mil-up mil-mb-60"><a href="https://github.com/ElkinNocuaDev/startwavesweb/releases/download/StartPay/app-release-signed.apk" class="mil-btn mil-button-transform mil-md mil-add-arrow" target="_blank" rel="noopener noreferrer">Download StartPay App</a></div>
                             </div>
                         </div>
                         <div class="mil-illustration-absolute mil-type-2 mil-up">
@@ -499,24 +787,24 @@
                         <div class="col-xl-3">
                             <h6 class="mil-mb-60">Follow Us</h6>
 
-							<!-- Redes sociales -->
-							<div class="mil-social-icons">
-								<a href="https://www.facebook.com/startwavespla" target="_blank"><i class="fab fa-facebook-f"></i></a>
-								<a href="https://x.com/StartWavesPla" target="_blank"><i class="fab fa-twitter"></i></a>
-								<a href="https://www.tiktok.com/@startwavestrends" target="_blank"><i class="fab fa-tiktok"></i></a>
-								<a href="https://www.linkedin.com/company/start-waves" target="_blank"><i class="fab fa-linkedin-in"></i></a>
-								<a href="https://www.youtube.com/c/StartWavesAcademy" target="_blank"><i class="fab fa-youtube"></i></a>
-								<a href="https://github.com/ElkinNocuaDev" target="_blank"><i class="fab fa-github"></i></a>
-							</div>
+                            <!-- Social media -->
+                            <div class="mil-social-icons">
+                                <a href="https://www.facebook.com/startwavespla" target="_blank" rel="noopener noreferrer"><i class="fab fa-facebook-f"></i></a>
+                                <a href="https://x.com/StartWavesPla" target="_blank" rel="noopener noreferrer"><i class="fab fa-twitter"></i></a>
+                                <a href="https://www.tiktok.com/@startwavestrends" target="_blank" rel="noopener noreferrer"><i class="fab fa-tiktok"></i></a>
+                                <a href="https://www.linkedin.com/company/start-waves" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="https://www.youtube.com/c/StartWavesAcademy" target="_blank" rel="noopener noreferrer"><i class="fab fa-youtube"></i></a>
+                                <a href="https://github.com/ElkinNocuaDev" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i></a>
+                            </div>
                         </div>
                         <div class="col-xl-3 mil-mb-60">
-                            <h6 class="mil-mb-60">Crypto Menu</h6>
+                            <h6 class="mil-mb-60">Ecosystem</h6>
                             <ul class="mil-footer-list">
                                 <li class="mil-text-m mil-soft mil-mb-15">
-                                    <a href="https://wallet.startwaves.co/" target="blank">Wallet</a>
+                                    <a href="https://wallet.startwaves.space/" target="_blank" rel="noopener noreferrer">Web Wallet</a>
                                 </li>
                                 <li class="mil-text-m mil-soft mil-mb-15">
-                                    <a href="https://market.startwaves.co/" target="blank">MarketCap</a>
+                                    <a href="https://market.startwaves.space/" target="_blank" rel="noopener noreferrer">MarketCap</a>
                                 </li>
                                 <li class="mil-text-m mil-soft mil-mb-15">
                                     <a href="politica.html">Privacy Policy</a>
@@ -530,24 +818,24 @@
                             <h6 class="mil-mb-60">Support</h6>
                             <ul class="mil-footer-list">
                                 <li class="mil-text-m mil-soft mil-mb-15">
-                                    Bogota, <br>Colombia
+                                    Bogotá, <br>Colombia
                                 </li>
                                 <li class="mil-text-m mil-soft mil-mb-15">
                                     +57 3245217436
                                 </li>
                                 <li class="mil-text-m mil-soft mil-mb-15">
-                                    soporte@startwaves.co
+                                    soporte@startwaves.space
                                 </li>
                             </ul>
                         </div>
                         <div class="col-xl-3 mil-mb-80">
                             <h6 class="mil-mb-60">Newsletter</h6>
-                            <p class="mil-text-xs mil-soft mil-mb-15">Subscribe and receive the latest StartPay updates</p>
+                            <p class="mil-text-xs mil-soft mil-mb-15">Subscribe to receive the official StartPay V2 launch announcement</p>
                             <form action="https://startwaves.us17.list-manage.com/subscribe/post?u=b600705c2967b084f9e4a62c0&amp;id=16fc4afd9c&amp;f_id=003fc2e1f0" 
-								method="post" 
-								target="_blank" 
-								class="mil-subscripe-form-footer">
-                                <input name="EMAIL" class="mil-input" type="email" placeholder="Email">
+                                method="post" 
+                                target="_blank" 
+                                class="mil-subscripe-form-footer">
+                                <input name="EMAIL" class="mil-input" type="email" placeholder="Your email address">
                                 <button type="submit"><i class="far fa-envelope-open mil-dark"></i></button>
                                 <div class="mil-checkbox-frame mil-mt-15">
                                     <div class="mil-checkbox">
@@ -562,10 +850,10 @@
                     <div class="mil-footer-bottom">
                         <div class="row">
                             <div class="col-xl-6">
-                                <p class="mil-text-s mil-soft">© 2025 Start Waves LLC</p>
+                                <p class="mil-text-s mil-soft">© 2026 Start Waves LLC • www.startwaves.space</p>
                             </div>
                             <div class="col-xl-6">
-                                <p class="mil-text-s mil-text-right mil-sm-text-left mil-soft">Developed by <a href="https://kadistu.com.co" target="blank">Kadistu Creative Agency</a></p>
+                                <p class="mil-text-s mil-text-right mil-sm-text-left mil-soft">Developed by <a href="https://kadistu.com.co" target="_blank" rel="noopener noreferrer">Kadistu Creative Agency</a></p>
                             </div>
                         </div>
                     </div>
@@ -577,18 +865,17 @@
         <!-- content end -->
     </div>
     <!-- wrapper end -->
-	
-	<div style="position: fixed; bottom: 20px; left: 20px; z-index: 9999;">
-		<a href="https://t.me/StartWavesBot" target="_blank" rel="noopener noreferrer" style="display: flex; align-items: center; background-color: #0088cc; color: white; padding: 10px 15px; border-radius: 30px; text-decoration: none; box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); font-family: Arial, sans-serif;">
-			<img src="https://upload.wikimedia.org/wikipedia/commons/8/82/Telegram_logo.svg" alt="Telegram Bot" style="width: 24px; height: 24px; margin-left: 10px;">
-			Support 24/7
-		</a>
-	</div>
+    
+    <div style="position: fixed; bottom: 20px; left: 20px; z-index: 9999;">
+        <a href="https://t.me/StartWavesBot" target="_blank" rel="noopener noreferrer" style="display: flex; align-items: center; background-color: #0088cc; color: white; padding: 10px 15px; border-radius: 30px; text-decoration: none; box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); font-family: Arial, sans-serif;">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/8/82/Telegram_logo.svg" alt="Telegram Bot" style="width: 24px; height: 24px; margin-right: 10px;">
+            Support 24/7
+        </a>
+    </div>
 
     <!-- jquery js -->
     <script src="js/plugins/jquery.min.js"></script>
-
-    <!-- swiper css -->
+    <!-- swiper js -->
     <script src="js/plugins/swiper.min.js"></script>
     <!-- gsap js -->
     <script src="js/plugins/gsap.min.js"></script>
@@ -603,72 +890,67 @@
     <!-- plax js -->
     <script src="js/main.js"></script>
 
+    <!-- STARTWAVES FUNDING POPUP V2 -->
+    <div id="fundingPopup" style="
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.7);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 99999;
+    ">
+      <div style="
+        display: inline-block;
+        border-radius: 20px;
+        overflow: hidden;
+        position: relative;
+        box-shadow: 0 20px 60px rgba(0,0,0,0.5);
+        max-width: 90vw;
+      ">
+        <!-- CLOSE -->
+        <span onclick="closePopup()" style="
+          position:absolute;
+          top:10px;
+          right:15px;
+          cursor:pointer;
+          font-size:18px;
+          color:white;
+          z-index:10;
+          opacity:0.8;
+        ">✕</span>
 
-        <!-- STARTWAVES FUNDING POPUP V2 -->
-<div id="fundingPopup" style="
-  position: fixed;
-  inset: 0;
-  background: rgba(0,0,0,0.7);
-  display: none;
-  align-items: center;
-  justify-content: center;
-  z-index: 99999;
-">
-
-  <div style="
-    display: inline-block;
-    border-radius: 20px;
-    overflow: hidden;
-    position: relative;
-    box-shadow: 0 20px 60px rgba(0,0,0,0.5);
-    max-width: 90vw;
-  ">
-
-    <!-- CLOSE -->
-    <span onclick="closePopup()" style="
-      position:absolute;
-      top:10px;
-      right:15px;
-      cursor:pointer;
-      font-size:18px;
-      color:white;
-      z-index:10;
-      opacity:0.8;
-    ">✕</span>
-
-    <a href="https://fund.startwaves.co/" target="_blank">
-      <img src="img/banner_fund.png" style="
-  display: block;
-  width: 100%;
-  max-width: 320px;
-  height: auto;
-">
-    </a>
-
-  </div>
-</div>
-
+        <a href="https://fund.startwaves.space/" target="_blank" rel="noopener noreferrer">
+          <img src="img/banner_fund.png" style="
+            display: block;
+            width: 100%;
+            max-width: 320px;
+            height: auto;
+          " alt="Start Waves Funding">
+        </a>
+      </div>
+    </div>
 
     <script>
-function closePopup(){
-  document.getElementById("fundingPopup").style.display = "none";
-  localStorage.setItem("fundingPopupSeen", "true");
-}
+    function closePopup(){
+      document.getElementById("fundingPopup").style.display = "none";
+      localStorage.setItem("fundingPopupSeen", "true");
+    }
 
-// ⏱ opción 1 (tiempo)
-setTimeout(() => {
-  if(!localStorage.getItem("fundingPopupSeen")){
-    document.getElementById("fundingPopup").style.display = "flex";
-  }
-}, 6000);
+    // ⏱ option 1 (time)
+    setTimeout(() => {
+      if(!localStorage.getItem("fundingPopupSeen")){
+        document.getElementById("fundingPopup").style.display = "flex";
+      }
+    }, 6000);
 
-// 📜 opción 2 (scroll inteligente)
-window.addEventListener("scroll", () => {
-  if(window.scrollY > 500 && !localStorage.getItem("fundingPopupSeen")){
-    document.getElementById("fundingPopup").style.display = "flex";
-  }
-});
-</script>
+    // 📜 option 2 (smart scroll)
+    window.addEventListener("scroll", () => {
+      if(window.scrollY > 500 && !localStorage.getItem("fundingPopupSeen")){
+        document.getElementById("fundingPopup").style.display = "flex";
+      }
+    });
+    </script>
 
 </body>
 
